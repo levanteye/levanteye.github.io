@@ -2,6 +2,43 @@
 
 Разборы Ближнего Востока по ивритским, арабским и английским источникам
 
+## 🧮 Сверка за декабрь: из 15 проверяемых пунктов канала подтвердились пять, не подтвердились восемь, два открыты
+
+Опубликовано 1 января 2027 (2027-01-01T19:23:00Z). Теги: Сверка, Кнессет, Иран, Ливан.
+Страница: https://levanteye.github.io/2027/01/sverka-dekabr/
+
+1) 1 декабря: мы писали, что из отменяемых законов срок есть только у закона о юрсоветнике — 1 января он вступал в силу. В ночь на 15 декабря кнессет отменил его, 59 голосами против 40, пишет Times of Israel. Подтвердилось.
+
+2) 5 декабря: мы передали версию «Вашингтон пост»: F-16 у Ормуза сбила иранская ракета. Через день ЦЕНТКОМ назвал причиной ошибочное наведение своего же самолёта. Не подтвердилось.
+
+3) 7 декабря: мы писали, что обвинение Каца — правительство собрано ради срыва удара по Ирану — держится на его слове. Совместную операцию не подтвердил никто, а 13-го Трамп переложил решение об ударах на Израиль. Подтвердилось.
+
+4) 20 декабря: мы писали, что до закона проект решения о службе работает через декларацию уклониста. В утверждённом тексте её нет: пункт сняли после возражения юрсоветника, сообщает Ynet. Не подтвердилось.
+
+5) 26 декабря: проверкой мы назвали военный ответ на удар по Абу Исе. «Хизбалла» подтвердила гибель и пригрозила «опасными последствиями», ответного удара к 1 января нет — как после гибели Табатабаи. Подтвердилось.
+
+Ещё подтвердились 21 голос «Яшар», обещанный Айзенкотом, и «жест по нулевой цене» в визите Каллас. Не подтвердились ещё шесть: соглашение с «Яадут ха-Торой» к 8 декабря, час присяги по отставке Троппера, «четыре месяца» на разоружение ХАМАСа (Либерман назвал три) и три пункта, которые мы поправили сами: сроки законов о службе, три министерства «Яадут ха-Торы» и связь UNIFIL между армиями.
+
+Открыты два: вывел ли минфин США из списка хоть одно работающее иранское судно и продлена ли гарантия израильским банкам на палестинские счета.
+
+Уточнений за месяц пять. Счёт — 5 из 15, следующая сверка 1 февраля.
+
+#Сверка
+👁 Око Леванта
+
+Источники:
+- https://www.timesofisrael.com/knesset-repeals-law-that-gutted-ags-powers-erasing-final-core-component-of-judicial-overhaul/
+- https://www.ynetnews.com/article/2naf8rtqp
+- https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran
+- https://aviationweek.com/defense/friendly-fire-caused-us-air-force-f-16-crash-near-iran-centcom
+- https://timesofisrael.com/eisenkots-cabinet-approves-framework-for-advancing-ultra-orthodox-draft-exemptions
+- https://www.ynetnews.com/article/bjci4xrbxl
+- https://aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting
+- https://www.jns.org/news/israel-news/hezbollah-confirms-slaying-of-its-chief-of-staff-bilal-abu-issa
+- https://www.agenzianova.com/en/news/Hezbollah-warns-Israel-of-dangerous-consequences-after-killing-Bilal-Abu-Issa/
+- https://al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping
+- https://www.bairdmaritime.com/shipping/tankers/eight-iran-linked-tankers-dropped-from-us-sanctions-list-for-likely-recycling
+
 ## 🌅 Утро: Трамп — «ничего немедленного», Иран засыпает площадки под десант
 
 Опубликовано 1 января 2027 (2027-01-01T06:31:00Z). Теги: Иран, США, Куба, Израиль.
