@@ -2,6 +2,32 @@
 
 Разборы Ближнего Востока по ивритским, арабским и английским источникам
 
+## ⚡ С 15:30 Иран закрывает нефтяные терминалы Залива — запретом, а не ракетами
+
+Опубликовано 2 января 2027 (2027-01-02T08:17:00Z). Теги: Иран, США, Залив.
+Страница: https://levanteye.github.io/2027/01/srochno-terminaly-zaliva/
+
+КСИР запретил танкерам швартоваться у нефтяных терминалов Персидского и Оманского заливов. Запрет действует с 17:00 по Тегерану, 15:30 по Израилю. Нарушителя объявят законной целью. Заявление распространило агентство Fars, его пересказывает AzerNews.
+
+Условие Трампа этой ночи: удар Ирана по энергетике региона — и иранская энергетика будет уничтожена. Запрет устроен так, что удара по нефти пока нет. Рискнуть или нет, теперь решают судовладельцы и терминалы.
+
+Ночью КСИР отчитался об ударах по базам США в Саудовской Аравии, ОАЭ и Кувейте. В Дубае обломки перехвата убили гражданина Индии. Об ударе по нефтяному объекту Залива не сообщили ни власти, ни КСИР.
+
+Запрет КСИР объясняет ударами по иранским мостам и подстанциям. Если удары продолжатся, «следующий ответ» будет по инфраструктуре. Чьей именно — в заявлении не сказано.
+
+Пресс-конференция Трампа назначена на 16:00 по Израилю — через полчаса после начала запрета.
+
+👁 Око Леванта
+
+Источники:
+- https://www.azernews.az/region/270280.html
+- https://www.newsquawk.com/headlines/analysis-us-and-israel-resume-major-strikes-on-iran-irgc-bans-tankers-from-docking-at-oil-terminals-in-the-gulf-and-gulf-of-oman-us-presser-at-1400gmt
+- https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae
+- https://www.timesofisrael.com/liveblog_entry/jordan-says-it-shot-down-seven-ballistic-missiles-fired-by-iran/
+- https://www.timesofisrael.com/liveblog_entry/one-killed-two-others-hurt-from-interception-debris-in-dubai-amid-iranian-attacks
+- https://www.middleeastmonitor.com/20270102-iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/
+- https://www.arabianbusiness.com/abnews/indian-national-killed-after-debris-falls-on-dubai-building
+
 ## 🌅 Утро: Иран сообщил о гибели Джалили, пять ракет — по Саудовской Аравии
 
 Опубликовано 2 января 2027 (2027-01-02T06:07:00Z). Теги: Иран, Саудовская Аравия, Ирак, США.
@@ -693,14 +719,14 @@ Axios 22 декабря сослался на три источника. По и
 
 — Утром — коротко, что пропустили русские ленты
 — В субботу — неделя в цифрах
-— В начале месяца — сверка: что из написанного подтвердилось, а что нет. За ноябрь подтвердились 10 из 18, один промах, семь ещё открыты
+— В начале месяца — сверка: что из написанного подтвердилось, а что нет. За декабрь подтвердились 5 из 15, восемь — нет, два ещё открыты
 
-Сирен и слухов здесь нет. С чего начать: levanteye.github.io/2026/12/sverka-noyabr/
+Сирен и слухов здесь нет. С чего начать: levanteye.github.io/2027/01/sverka-dekabr/
 
 👁 Око Леванта
 
 Источники:
-- https://levanteye.github.io/2026/12/sverka-noyabr/
+- https://levanteye.github.io/2027/01/sverka-dekabr/
 - https://t.me/levanteye
 
 ## ⚡ «Хизбалла» объявила о гибели Абу Исы — в заявлении нет ни должности, ни угрозы ответа
